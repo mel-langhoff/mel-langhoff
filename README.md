@@ -6,8 +6,8 @@
 
 *Making technology unnecessarily interesting.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-CE0031?style=for-the-badge)](https://www.mel-langhoff.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4B145B?style=for-the-badge)](https://www.linkedin.com/in/melissalanghoff)
+[![Portfolio](https://img.shields.io/badge/Portfolio-CE0031?style=for-the-badge)](https://mel-langhoff.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4B145B?style=for-the-badge)](https://linkedin.com/in/melissalanghoff)
 [![Understudy](https://img.shields.io/badge/Understudy-FFB6C1?style=for-the-badge)](https://understudyitstechnically.art)
 
 </div>
